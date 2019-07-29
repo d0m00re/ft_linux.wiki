@@ -19,3 +19,5 @@ https://doc.ubuntu-fr.org/chroot
 
 1) utilisation ;
 
+
+http://fr.linuxfromscratch.org/archives/LFS-8.4/LFS-8.4-fr.pdf
